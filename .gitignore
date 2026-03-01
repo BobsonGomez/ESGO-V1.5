@@ -1,0 +1,14 @@
+# Ignore large ML model
+ai-engine/model.pt
+
+# IDE files
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+venv/
+*.pyc
+
+# Env
+.env
